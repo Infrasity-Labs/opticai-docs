@@ -1,0 +1,82 @@
+---
+title: Core Concepts
+description: Plain-language definitions and formulas for prompts, clusters, answers, citations, share of voice, rank and the other terms Optic uses.
+icon: BookOpen
+---
+
+Every number in Optic is an estimate worked out from sampled AI answers. This glossary defines each term in plain words.
+
+## Things you track
+
+| Term | Meaning |
+| --- | --- |
+| **Prompt** | A question sent to an AI engine, such as "Best API gateway tools for startups". |
+| **Cluster** | A named group of prompts about one topic, with your domain as the target and your competitors tagged. Signup creates one per topic you pick. |
+| **Engine** | An AI answer engine Optic asks: ChatGPT, Claude, Gemini, Perplexity, Google AI Overview, Copilot or Grok. Which ones you get depends on your account. |
+| **Scan** | One round of asking every tracked prompt on every available engine. |
+| **Answer** | One engine's reply to one prompt. |
+| **Competitor** | A domain tagged on a cluster (up to 10 at signup). Used to label domains as **Competitor** and to find your top rival. |
+
+## Things Optic measures
+
+| Term | Meaning | How it is worked out |
+| --- | --- | --- |
+| **Mention** | Your brand name appears in an answer. | Name match in the answer text |
+| **Cited answer** | An answer that mentions you. | |
+| **Citation** | One distinct page cited in an answer. A bare list of domains is not counted. | |
+| **Citation rate** | How often answers cite you. | Cited answers ÷ answers checked × 100 |
+| **Share of voice** | Your share of all citations, yours and everyone else's. It counts citations, not answers. | Your citations ÷ all citations × 100 |
+| **SoV rank** | Your place on the leaderboard of domains by citations. Empty if you have none. | 1 + the number of other domains with more citations than you |
+| **Rank** | Your position inside one answer. 1 is first. | See below |
+| **Avg position** | Your average best position across answers that cite you. | Average of your best rank in each cited answer |
+| **Cited domain** | The main website behind a cited page, for example `example.com`. | |
+
+### Windows and changes
+
+The overview covers the last 7, 30 or 90 days (30 by default), or a custom range. Change arrows compare against the equally long period before it, and only appear when that earlier period has enough answers.
+
+### Worked example
+
+Over 30 days one cluster has 20 answers.
+
+- 6 answers name you, so **Citation rate** is 6 ÷ 20 = **30%**.
+- Those 20 answers contain 80 citations in total, 8 of them to your pages, so **Share of voice** is 8 ÷ 80 = **10%**.
+- Two other domains have 12 and 9 citations. Both beat your 8, so your **SoV rank** is **3**.
+- In the 6 cited answers your best ranks were 1, 2, 2, 3, 1 and 5, so **Avg position** is 14 ÷ 6 = **2.3**.
+
+## How rank is read
+
+Optic reads your position from how the answer is laid out. A numbered list or table gives your row number. A bulleted list gives your bullet position. For paragraph answers, Optic works out the order in which the answer recommends companies and uses your place in it. If the answer names you but no sensible position can be found, it still counts as cited, just without a rank.
+
+## Topic status
+
+Each cluster gets a status based on the period you are viewing.
+
+| Status | Meaning |
+| --- | --- |
+| **Leading** | Citation rate is 40% or higher |
+| **Growing** | Citation rate is 15% or higher |
+| **Needs work** | Anything else |
+| **Check target** | Your domain is among the most cited, yet answers rarely name you (citation rate under 2% over at least 10 answers). Check that the cluster's target domain and brand name are right |
+| **No data** | No answers in the period |
+
+A cluster is re-scanned only while its **Auto-monitor** switch is on. If it is off, no new scans run, but past answers still count in your history.
+
+## Prompt terms
+
+| Term | Meaning |
+| --- | --- |
+| **Unbranded prompt** | A generic question that names no company. Optic writes only these, so you see whether engines recommend you unprompted. |
+| **Branded prompt** | A prompt you add that names a company. It tests what an engine knows about you, not whether it recommends you. |
+| **Prompt status** | **Owned** (cited first in the latest scan), **Cited, not first**, **Dropped** (cited earlier in the period, not in the latest scan), **Never cited**. |
+
+## Domain types
+
+Cited domains are grouped as **You**, **Related** (your brand on another domain ending), **Competitor**, **Editorial**, **UGC**, **Reference**, **Corporate**, **Institutional** or **Other**.
+
+## Next steps
+
+<Cards>
+<Card title="Clusters" href="/docs/product/clusters" icon="Boxes" description="Work with clusters and Auto-monitor." />
+<Card title="Sources" href="/docs/product/sources" icon="Globe" description="See which domains engines cite." />
+</Cards>

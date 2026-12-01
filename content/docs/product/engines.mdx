@@ -1,0 +1,84 @@
+---
+title: Engines
+description: See how each AI answer engine treats you, from citation rate to the pages it cites.
+icon: Cpu
+---
+
+The **Engines** page (sidebar **Monitor** → **Engines**) compares the AI engines Optic scans. Use it to find engines that never cite you, and to see which of your pages each one picks up. The sidebar badge is the number of engines available to you, and the default range is 30 days.
+
+## Which engines are tracked
+
+| Engine | Availability |
+| --- | --- |
+| ChatGPT, Claude, Gemini, Perplexity | Tracked for every account. |
+| Google AI Overview, Copilot, Grok | Only available to some accounts. When off, they do not appear anywhere in the dashboard. |
+
+<Callout type="info" title="Google AI Overview">
+Google answers only some prompts with an AI Overview. An empty Google AI Overview cell means none was shown or it was not scanned yet, not that the scan failed.
+</Callout>
+
+## Sections
+
+### Engine coverage
+
+One tile per engine with a chip: **Tracked**, or **Low data** when the engine returned too few answers in the range to read reliably (roughly 30 answers, or 3% of all answers if that is higher). A low data engine is dimmed below, because a rate on a handful of answers is noise.
+
+### Engine cards
+
+| Item | Meaning |
+| --- | --- |
+| Big number | Cited answers divided by answers for that engine. A dash when low data. |
+| "N prompts" | Answers from that engine in the range. |
+| "N citations to you" | Distinct pages of yours cited by that engine. |
+| "X% share" | Your citations divided by all citations in that engine's answers. |
+| Sparkline | The engine's daily citation rate. |
+
+Example: ChatGPT returned 48 answers and cited you in 12, so the card shows 25.0%. Its answers carried 200 citations, 18 on your domains, so it reads "18 citations to you · 9.0% share".
+
+### Engines over time
+
+One line per engine with enough data. Toggle **Citation rate**, **Position** or **Share of voice**. A day shows a point only when the engine gave at least 3 answers. You need two scanned days, otherwise you see "Not enough scans in this range to draw a trend yet."
+
+### Clusters by engine
+
+One row per tracked cluster, one column per engine. Each cell shows how many prompts in the cluster that engine cited you on, out of all prompts. Green is 60% or more, yellow from 30%, red below 30%. Click a row to open [Cluster detail](/docs/product/cluster-detail).
+
+Example: a cluster with 10 prompts where ChatGPT cited you on 6 shows `6/10` in green. If it cited you on 2, it shows `2/10` in red.
+
+### Pages each engine cites
+
+One panel per engine with enough data, for example "Pages ChatGPT cites":
+
+- Your cited pages by type: **Homepage**, **Blog**, **Service page** or **Other**.
+- **Your top pages here**: up to 3 pages with citation counts.
+- **Top third-party source**: the other site this engine cites most.
+
+If nothing was recorded you see "No citations recorded".
+
+### Prompt by engine
+
+One row per prompt (20 per page), one cell per engine: your rank, a check mark when cited without a rank, a red cross when not cited, a yellow `?` when there is no answer. Click a row to open the prompt popup described on [Prompts](/docs/product/prompts). **Export** downloads this grid as a CSV.
+
+## Gotchas
+
+<Accordions>
+<Accordion title="The engine filter does nothing here">
+This page always shows every engine available to you. Cluster and date range filters do apply.
+</Accordion>
+<Accordion title="An engine shows Low data">
+It returned too few answers to read reliably. Widen the range or wait for more scans before treating a 0% as a drop. The Overview also lists it under **Needs attention**.
+</Accordion>
+<Accordion title="Gemini and Google AI Overview look different">
+They are separate engines and are never merged.
+</Accordion>
+<Accordion title="I do not see Grok, Copilot or Google AI Overview">
+These engines are only available to some accounts.
+</Accordion>
+</Accordions>
+
+## Next steps
+
+<Cards>
+<Card title="Prompts" href="/docs/product/prompts" icon="MessageSquare" description="Read one prompt's answer on every engine." />
+<Card title="Sources" href="/docs/product/sources" icon="Globe" description="See which sites engines quote across all answers." />
+</Cards>

@@ -1,0 +1,104 @@
+---
+title: Prompts
+description: Every tracked prompt with its status, citation rate, your share, rank and result on each engine.
+icon: MessageSquare
+---
+
+A **prompt** is a question Optic asks each AI engine, such as "Best developer marketing agencies for tech startups". The **Prompts** page (sidebar **Monitor** → **Prompts**) lists every prompt across your clusters and tells you whether engines cite you, at what rank, and who wins when they do not. The sidebar badge is the number of prompts in active clusters.
+
+## Page layout
+
+| Part | What it does |
+| --- | --- |
+| **Export CSV**, **Add prompts** | Export the rows currently shown, or add new prompts. |
+| Cluster tabs | **All clusters** plus one tab per cluster, each with a count. |
+| Status cards | **All prompts**, **Owned**, **Cited, not first**, **Dropped**, **Never cited**, **Not scanned yet**. Click one to filter the table. |
+| Toolbar | **Search prompts** (prompt text or cluster name), **Intent** and **Sort**. |
+| Table | 20 prompts per page. Click a row to open the prompt popup. |
+
+The filter bar works as on the [Overview](/docs/product/overview). The default range is 7 days.
+
+### Status
+
+| Status | Meaning |
+| --- | --- |
+| **Never cited** | Scanned in the range and never cited. |
+| **Dropped** | Cited earlier in the range, but not in the latest scan. |
+| **Owned** | Cited at #1 in the latest scan. |
+| **Cited, not first** | Cited in the latest scan, but not at #1. |
+| **Not scanned yet** | No answers in the range: the prompt is new, or its cluster has tracking off (shown as **Tracking off** with a **Turn on tracking** link). These rows cannot be opened. |
+
+### Columns
+
+| Column | Meaning |
+| --- | --- |
+| **Prompt** | The text, its cluster, intent and how many prompts were checked. |
+| **Cited** | Cited answers divided by answers checked, with a margin of error. |
+| **Your share** | Your citations divided by all citations for this prompt. |
+| **Rank** | Your best rank among engines' latest scans, with an arrow for the change since the scan before. A dash means not cited. |
+| Engine columns | A number is that engine's latest rank. A check mark means cited without a rank. A red cross means answered, not cited. A yellow `?` means no answer in range. |
+| **Most cited** | The domain cited most for this prompt. Your own domain shows as **You**. |
+
+#### Worked example
+
+Prompt "best developer marketing agencies", last 30 days, 4 engines, 3 scans each:
+
+- 12 answers, 5 cited: **Cited** is 5 / 12 = 41.7%.
+- Those answers carry 60 citations, 9 on your domains: **Your share** is 9 / 60 = 15%.
+- In the latest scan ChatGPT ranks you #2, Claude #3, the others do not cite you. **Rank** is the best, **#2**, and the status is **Cited, not first**.
+- If the scan before had you at #4, the arrow shows an improvement of 2.
+
+### Intent
+
+Optic guesses intent from the wording: **pricing** (price, cost, fees), **ROI** (measure, metrics, attribution), **how-to-choose** (vs, compare, alternatives), **how-to** (how to, what is, guide), **best-of** (best, top, recommended), otherwise **other**. The **Intent** filter lists only intents you have.
+
+### Sort options
+
+**Most prompts checked** (default), **Highest citation rate**, **Lowest citation rate**, **Best rank** and **Highest share**. Prompts not scanned yet always sort last.
+
+## The prompt popup
+
+Click a row to see that prompt's results.
+
+| Part | Contents |
+| --- | --- |
+| Header | Prompt, cluster, status, intent, and **Open full page**. |
+| Four tiles | **Citation rate**, **Your share**, **Rank** ("was #4" or "no earlier scan") and **Engines citing you** as `cited/scanned`. |
+| Why line | **Why owned** or **Why not first**, a plain sentence on the gap. |
+| **Model results** | One card per engine. Pick an engine, then a run (rank, check mark or cross, with the date) to read the stored answer: who the engine named in what order, the full answer with brands marked, and the pages cited. |
+| **Compare brands** | Up to 12 domains with share and citation counts. You and tagged competitors are highlighted. |
+| **Sources** | Domains with number of pages, citations and type. |
+| **History** | Your position in the last two runs and the citation rate trend. |
+| **Related prompts** | Other prompts in the cluster. Click to switch. |
+| Side cards | **You in this answer** and **Next step**, a suggested fix. |
+
+<Callout type="info" title="Position is mention order">
+In a stored answer, your position follows the order in which the answer names brands. A page of yours listed only as a linked source, without the answer naming your company, is not counted as a mention.
+</Callout>
+
+**Open full page** adds a day by day timeline, **By engine**, **Trend over time**, **Why you are losing this prompt**, **Suggested fix**, **Who gets cited in this answer** and **Same topic, same problem**.
+
+## Add, edit and delete prompts
+
+| Action | How |
+| --- | --- |
+| **Add prompts** | Pick a cluster and paste one prompt per line. Bullets and numbering are removed and duplicates are skipped. Up to 100 at a time and 40 per cluster. |
+| Edit or delete one | Use the three dots on a row: **Edit prompt** or **Delete prompt…**. Editing starts a fresh history. |
+| Manage many | Open the cluster and use **Manage prompts**. See [Cluster detail](/docs/product/cluster-detail). |
+
+A new prompt shows **Not scanned yet** until the next scan, which needs the cluster's Auto-monitor on.
+
+## Empty states
+
+| You see | Why |
+| --- | --- |
+| "No prompts tracked in this range yet." | No cluster has prompts, or none were scanned. |
+| "No prompts match these filters." | Your status, intent or search hides every row. |
+| Red banner with **Try again** | The data failed to load. |
+
+## Next steps
+
+<Cards>
+<Card title="Cluster detail" href="/docs/product/cluster-detail" icon="Layers" description="The same prompts inside one cluster, with the per engine map." />
+<Card title="Sources" href="/docs/product/sources" icon="Globe" description="See which sites win the prompts you lose." />
+</Cards>

@@ -1,0 +1,89 @@
+---
+title: Listicles
+description: Find the "best of" and "top N" pages AI engines cite for your prompts, see which ones skip you, and draft an outreach pitch.
+icon: ListOrdered
+---
+
+**Listicles** (under **Market**) lists the third-party roundup pages, such as "10 best CRM tools", that AI engines cite for your tracked prompts, grouped by cluster and prompt. Pages that never appear in the same answer as your brand are your outreach targets. The sidebar badge shows how many distinct listicles were found.
+
+## How a page counts as a listicle
+
+Optic recognises listicles from the shape of the page address, not by reading the page. Addresses that start with a number (`/10-best-crm-tools`), or contain words like `best`, `top`, `tools`, `software`, `apps`, `examples`, `tips`, `ways`, `ideas` or `list`, count. Your own pages are never listed.
+
+<Callout type="info">
+Because this is based on the address, a roundup with a plain address such as `/crm-guide` can be missed, and an unrelated page with `tools` in its address can slip in.
+</Callout>
+
+## Use the page
+
+<Steps>
+<Step>
+
+### Set the scope
+
+Use the filter bar for **Range** (7, 30 or 90 days, default 30), **Cluster** and **Engines**. Only clusters with tracking on and at least one prompt are counted.
+
+</Step>
+<Step>
+
+### Read the stat cards
+
+| Card | Meaning |
+| --- | --- |
+| **Listicle citations** | Times engines cited a third-party listicle. The caption compares it to comparison pages, for example "2.5x comparisons". |
+| **Also cite you** | Citations where the same answer also cited your domain, with the percent of listicle citations. |
+| **Listicles tracked** | Distinct listicle pages cited. |
+| **Not listing you** | Distinct listicle pages that were never cited alongside you. |
+
+</Step>
+<Step>
+
+### Pick a cluster and open a prompt
+
+**All clusters** comes first. Each cluster tab shows how many listicles it has and how many are missing you. Open a prompt to see the listicles engines cited for it.
+
+</Step>
+<Step>
+
+### Pitch or keep fresh
+
+Click **Pitch listing** on a **Missing** row, or **Keep fresh** on a **Lists you** row.
+
+</Step>
+</Steps>
+
+Filter with the **Listing status** toggle (**All**, **Missing**, **Lists you**), or **Search prompts, domains, pages**. The engine filter keeps pages cited by at least one chosen engine. Prompts are sorted by how many listicles skip you, then by total citations, and each header shows "N skip you".
+
+## Row columns
+
+| Column | Meaning |
+| --- | --- |
+| Domain and type | The site and whether it is a competitor, publisher and so on. |
+| Page | The cited page. Its title is guessed from the address. |
+| **Lists you** / **Missing** | **Lists you** means your domain was cited in the same answer as this page at least once. It does not guarantee the page's own list includes you. **Missing** means that never happened. |
+| cites | Times the page was cited for this prompt. |
+| Engines | Which engines cited it. |
+
+## Pitch dialog
+
+The dialog opens with a short strategy note naming the site, the prompt and whether you already appear next to it. Under **Create a pitch**, choose a channel (**Email** or **LinkedIn DM**) and an intent (**Add us to the list**, **Offer an update** or **Offer data or a quote**), then click **Create pitch**. You get a ready-to-edit draft built from the page title, the site and your company name. Copy it and send it yourself.
+
+<Callout type="warn" title="Outreach tracking shows sample data">
+In **Outreach pipeline**, only **To pitch** is real. **Pitched**, **Replied**, **Listed** and **Cited by AI** stay at 0 and are marked as sample. Contacts under **Sample contacts** are placeholders, so find the right person yourself.
+</Callout>
+
+## Export and share
+
+**Export** downloads a CSV of the filtered rows with cluster, prompt, listicle page, domain, citations, whether it was co-cited with you, engines and a next step. **Share report** copies a link to the page with your cluster selection. **Refresh** reloads the data.
+
+## Good to know
+
+- The page needs finished prompt runs. With none you see "No listicles match these filters".
+- Your position inside someone else's list is not known from citation data.
+
+## Next steps
+
+<Cards>
+<Card title="Sources" href="/docs/product/sources" icon="Globe" description="See every domain engines cite, not just listicles." />
+<Card title="Reddit" href="/docs/product/reddit" icon="MessageCircle" description="Another off-site surface where engines pull answers." />
+</Cards>

@@ -1,0 +1,85 @@
+---
+title: Slack
+description: Add the Optic Slack app, pick a channel, and send alerts and weekly reports there.
+icon: MessageSquare
+---
+
+Connect Slack once per company and Optic posts AI visibility alerts, sprint alerts and the weekly Checklist report to the channel you choose.
+
+## Connect
+
+<Steps>
+<Step>
+
+### Open Notifications
+
+Go to **Settings → Notifications**. The **Slack Integration** card says **Connect Slack first to enable alert rules.** until Slack is connected.
+
+</Step>
+<Step>
+
+### Add to Slack
+
+Click **Add to Slack**. You are sent to Slack to choose a workspace and approve the Optic app.
+
+</Step>
+<Step>
+
+### Return to Settings
+
+After approval you come back to Settings with Slack connected. If you cancel on Slack's page, nothing is connected and you can try again.
+
+</Step>
+<Step>
+
+### Choose a channel
+
+Click **Change channel** and pick where messages should go. For a public channel, Optic joins it for you. For a private channel, type `/invite` in Slack to add the Optic app yourself.
+
+</Step>
+</Steps>
+
+New channels you create in Slack appear in the list after the list is refreshed.
+
+## Different channels per feature
+
+You can send sprint alerts and the Checklist report to different channels. Pick a channel for each feature in the card. A private channel asks you to invite the app first.
+
+## What Slack receives
+
+| Message | When it is sent |
+| --- | --- |
+| **Alert rules** | When a rule fires. Rules need Slack connected first. Triggers are **Citation rate drop**, **Competitor gains citation** and **Fell out of top 3**, with thresholds of 5, 10, 15 or 20 percent. |
+| **Sprint and topic alerts** | To the channel chosen for sprints. If none is chosen, nothing is sent. |
+| **Weekly Checklist report** | Every Monday. On the **Reports** tab, the **Checklist Slack Report** card lets you paste an incoming webhook URL to send it to a specific channel. |
+
+**Example:** you set a **Citation rate drop** rule at 10 percent. If a topic's citation rate goes from 40 percent to 30 percent or lower, Optic posts an alert to your channel.
+
+## Send a test message
+
+Use the test button on the card to post a short message to the selected channel. If it says no channel is selected, pick one first. If Slack rejects it, invite the app to the channel and try again.
+
+## Disconnect
+
+Click **Disconnect** on the **Slack Integration** card. Alerts stop until you connect again.
+
+## Common problems
+
+<Accordions>
+<Accordion title="not_in_channel on the first alert">
+The app is not in a private channel. Type `/invite` in that channel in Slack to add it.
+</Accordion>
+<Accordion title="Messages land in the wrong channel">
+You may have connected before Optic could choose channels. Click **Add to Slack** again to reconnect, then pick the channel.
+</Accordion>
+<Accordion title="Invalid state token">
+The sign-in took too long or was blocked. Start again from **Settings → Notifications**.
+</Accordion>
+</Accordions>
+
+## Next steps
+
+<Cards>
+  <Card title="Settings" href="/docs/product/settings" icon="Settings" description="Notifications and reports tabs." />
+  <Card title="Prompts" href="/docs/product/prompts" icon="MessageSquare" description="What alert rules watch." />
+</Cards>

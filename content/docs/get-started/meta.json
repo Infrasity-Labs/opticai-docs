@@ -1,0 +1,11 @@
+{
+  "title": "Get started",
+  "description": "What Optic is, how to run your first scan, and the vocabulary used everywhere else.",
+  "icon": "Rocket",
+  "root": true,
+  "pages": [
+    "what-is-optic",
+    "quickstart",
+    "core-concepts"
+  ]
+}

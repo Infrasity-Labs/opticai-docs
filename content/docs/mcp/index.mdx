@@ -1,0 +1,42 @@
+---
+title: MCP Server
+description: Use Optic from Claude and other AI assistants by asking questions in plain language.
+icon: Cable
+badge: Beta
+---
+
+Optic has a built-in connection for AI assistants. Once connected, an assistant like Claude can read your AI visibility data, sprints and topics, and make changes you confirm, all from a chat. You do not need to switch tabs.
+
+## What you can ask
+
+- "Which companies do I have access to in Optic?"
+- "Show me the GEO dashboard."
+- "Which clusters lost citations this month?"
+- "List my sprints and what is still unpublished."
+- "Create a sprint called Q2 Launch from July 1 to July 14."
+
+The assistant uses the same data you see in the product: AI visibility overview, clusters, prompts, citations, competitors, engines, listicles, Reddit threads, sprints, topics, Google Analytics and Search Console numbers, reports and checklists. See [Tools](/docs/mcp/tools) for the full list.
+
+## Security and access
+
+- **It only sees your company.** Every request is tied to the Optic account you signed in with.
+- **There is no open-ended database access.** The assistant can only do the specific things listed in [Tools](/docs/mcp/tools).
+- **Changes need confirmation.** Before updating or deleting sprints and topics, or changing settings and integration defaults, the assistant shows a preview. Nothing changes until you approve it.
+- **Creating is lighter.** Creating a sprint, topic or cluster, and moving a topic, does not ask for a second confirmation.
+- **Usage is limited.** Each connection has a per-minute and per-hour cap. If you hit it, the assistant tells you to wait a moment.
+- **You can revoke access.** In **Settings → Integrations → AI Connections (MCP)**, the **Connected apps** list shows each app with when it connected, when it was last used, and its recent activity. Click **Revoke** next to an app and confirm to cut it off.
+
+<Callout type="info" title="Data freshness">
+Some numbers, such as Google Analytics and Search Console metrics, come from Optic's regularly refreshed data rather than a live lookup. They match what you see in the dashboard.
+</Callout>
+
+<Callout type="idea" title="Availability">
+If the **AI Connections (MCP)** card shows **Disabled**, MCP is not turned on for your workspace. Contact support.
+</Callout>
+
+## Next steps
+
+<Cards>
+  <Card title="Connect a client" href="/docs/mcp/connect" icon="Plug" description="Set up Claude Desktop and other clients." />
+  <Card title="Tools" href="/docs/mcp/tools" icon="Wrench" description="Everything your AI can do in Optic." />
+</Cards>

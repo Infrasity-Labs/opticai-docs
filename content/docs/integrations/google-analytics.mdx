@@ -1,0 +1,80 @@
+---
+title: Google Analytics
+description: Connect a GA4 property to Optic to see landing pages, referrers and traffic from AI answer engines.
+icon: ChartColumn
+---
+
+Connecting Google Analytics 4 adds traffic data to Optic, including visits that arrive from AI answer engines such as ChatGPT and Perplexity. Each company has its own GA4 property.
+
+## Connect
+
+<Steps>
+<Step>
+
+### Open the integration
+
+Go to **Settings → Integrations** and find the **Google Analytics 4** card. It shows **Not Connected** until set up.
+
+</Step>
+<Step>
+
+### Click Connect
+
+Sign in with the Google account that can see your GA4 property. Optic asks for read-only access.
+
+</Step>
+<Step>
+
+### Approve and return
+
+After you approve, you land back in Settings.
+
+</Step>
+<Step>
+
+### Check the property
+
+The card shows **Connected Property**. Optic picks one automatically by matching your company's domains and name. If it picked the wrong one, choose another from the selector and save.
+
+</Step>
+</Steps>
+
+## What Optic reads
+
+- **Sessions, total users and new users**, by landing page and channel.
+- **Landing-page performance**, compared with the previous period.
+- **Referrers**, meaning the sites that send you visitors.
+- **AI referrers**, meaning visits from ChatGPT, OpenAI, Perplexity, Gemini, Claude, Copilot and similar engines. Visits from your own posts on Medium and dev.to are included too.
+- **History** for a single page, up to 90 days (28 by default).
+
+<Callout type="info">
+AI referrers are recognised by name. An engine that is not in the list above, such as Grok, is not shown separately in this view.
+</Callout>
+
+## Reconnect and disconnect
+
+Once connected, the button reads **Reconnect**. It restarts the sign-in so you can switch Google accounts or refresh expired access. There is no disconnect button; to remove Optic's access, revoke it in your Google account's security settings.
+
+## Common problems
+
+<Accordions>
+<Accordion title="GA4 not configured for this company">
+Nothing has been connected yet. Connect from **Settings → Integrations**.
+</Accordion>
+<Accordion title="No GA4 property ID available">
+You are connected but no property is selected. Choose one under **Connected Property** and save.
+</Accordion>
+<Accordion title="Changing the property has no effect">
+Make sure you saved the selection with the card's save button, then reload the page.
+</Accordion>
+<Accordion title="The wrong property was picked">
+Pick the right one in the selector. If it is missing from the list, reconnect with the Google account that has access to it.
+</Accordion>
+</Accordions>
+
+## Next steps
+
+<Cards>
+  <Card title="Google Search Console" href="/docs/integrations/google-search-console" icon="Search" description="Pair GA4 with search performance data." />
+  <Card title="Settings" href="/docs/product/settings" icon="Settings" description="Where the integration cards live." />
+</Cards>

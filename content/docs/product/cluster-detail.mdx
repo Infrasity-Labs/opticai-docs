@@ -1,0 +1,112 @@
+---
+title: Cluster Detail
+description: Read one cluster in depth, from headline numbers to each prompt's result on every engine.
+icon: Layers
+---
+
+The cluster page shows one cluster's citation rate, trend, prompt health, per engine coverage, every prompt, who you compete with and what to do next. Its numbers match the [Overview](/docs/product/overview), scoped to this cluster.
+
+Open it from sidebar **Monitor** → **Clusters**, from a row in **Clusters at a glance**, or from the cluster chips at the top of the page.
+
+## Header
+
+The header shows the cluster name and a line such as "12 prompts · 96 prompts checked · status: growing". See [Clusters](/docs/product/clusters) for the status meanings. If you track several clusters, chips let you jump between them.
+
+Buttons: **Manage prompts**, **Add prompts**, the actions menu (edit competitors, edit target domains, Auto-monitor, delete) and **Export**, which downloads the prompt table as a CSV. The filter bar works as on the Overview, and the default range is 7 days.
+
+## Headline numbers
+
+| Tile | Meaning |
+| --- | --- |
+| **Citation rate** | Cited answers divided by answers in this cluster, with margin of error, change in points versus the previous period, and a **Real change** or **Within noise** chip. The footer reads "30 of 120 prompts". |
+| **Share of voice** | Your share of all cited pages in the cluster, with your rank ("#2 in this cluster"). |
+| **Avg position** | Average best rank when you are cited. Lower is better. |
+| **Top rival** | The competitor domain with the most citations, and its share. |
+| **Listicles skipping you** | Third-party list pages that name your rivals but not you. See [Listicles](/docs/product/listicles). |
+
+## Panels
+
+### Citation rate over time
+
+The same timeline as the Overview for this cluster: **Days cited**, **Longest uncited stretch**, **First cited**, **Change in citation rate**, and a chart you can switch between **Citation rate**, **Position** and **Share of voice**. Click a dot to see one day.
+
+### Prompt health
+
+A bar and counts of this cluster's prompts by status, with a line such as "3 prompts need attention: 1 dropped, 2 never cited."
+
+| Status | Meaning |
+| --- | --- |
+| **Owned** | Cited at #1 in the latest scan. |
+| **Cited, not first** | Cited in the latest scan, but not at #1. |
+| **Dropped** | Cited earlier in the range, not in the latest scan. |
+| **Never cited** | Scanned in the range and never cited. |
+
+A prompt with no answers in the range shows **Not scanned yet**.
+
+### Engines in this cluster
+
+One row per engine with `cited/ran`: how many prompts that engine ran, and on how many it cited you at least once. An engine with too little data shows **Low data**.
+
+### Prompt map
+
+The main table, 15 prompts per page, with a **Search prompts** box. Click a prompt to open its popup (see [Prompts](/docs/product/prompts)).
+
+| Column | Meaning |
+| --- | --- |
+| **Prompt** | The question, its intent (pricing, how-to-choose, ROI, how-to, best-of, other) and how many answers it has. |
+| **Status** | One of the statuses above. |
+| **Cited** | Citation rate for this prompt. |
+| **Rank** | Best rank in the latest scan, with an arrow for the change since the scan before. |
+| One column per engine | A number is your rank. A check mark means cited without a numeric rank. A red cross means answered, not cited. A yellow `?` means no answer in the range. |
+| **Most cited** | The domain cited most often for this prompt. |
+| Three dots | **Edit prompt** and **Delete prompt…**. |
+
+Google only answers some prompts with an AI Overview, so a `?` there can mean "none shown", not a failure.
+
+### Who you compete with here
+
+Domains ranked by their average share per prompt. Your own row is highlighted. Example with two prompts:
+
+| Prompt | You | rival.com |
+| --- | --- | --- |
+| A | 50% | 30% |
+| B | 10% | 70% |
+| Average | 30% | 50% |
+
+### Pages that earn citations
+
+For each prompt, the top cited page is picked, then the panel counts how many prompts each page tops. Your own pages are highlighted.
+
+### Next for this cluster
+
+Up to three suggested actions, plus a link to the pitch list of listicles that skip you and a count of prompts that never cite you.
+
+## What you might see instead
+
+| You see | Why |
+| --- | --- |
+| **Not tracked yet** with **Turn tracking on** | Auto-monitor is off and there are no answers yet. |
+| Yellow notice "Tracking is off for this cluster…" | Tracking is off, but earlier answers exist. The numbers are historical. |
+| "We couldn't find this cluster." | The address matches no cluster. Use **Back to the overview**. |
+| Red banner with **Try again** | The data failed to load. |
+
+## Gotchas
+
+<Accordions>
+<Accordion title="A prompt I am cited for shows Dropped">
+Status uses your numeric rank in the latest scan. A cited answer with no numeric rank counts as no rank, so the prompt can show **Dropped**. Open the prompt popup and read the stored answer to check.
+</Accordion>
+<Accordion title="Rank shows a dash">
+The prompt was not cited in the latest scan, or has no scan in the range.
+</Accordion>
+<Accordion title="Numbers look low after I changed the target domain">
+Whether an answer counts as cited is saved when the scan runs, so old answers keep their result. Share of voice, owned pages and top rival use your current target domains. Expect citation rate to improve as new scans arrive.
+</Accordion>
+</Accordions>
+
+## Next steps
+
+<Cards>
+<Card title="Prompts" href="/docs/product/prompts" icon="MessageSquare" description="The prompt popup and the all-prompts table." />
+<Card title="Engines" href="/docs/product/engines" icon="Cpu" description="How each engine treats you across clusters." />
+</Cards>

@@ -1,0 +1,96 @@
+---
+title: Reddit
+description: See which Reddit threads AI engines cite for your prompts, whether they mention you, and draft a reply for the ones that do not.
+icon: MessageCircle
+---
+
+**Reddit** (under **Market**) shows every Reddit thread AI engines cited across your tracked clusters, ranks them by citations, flags whether each mentions your brand, and drafts a reply for threads that do not. The sidebar badge shows how many threads were cited.
+
+The threads come from your regular prompt runs (see [Prompts](/docs/product/prompts)), not from a Reddit search. A thread cited with different tracking links counts as one thread. Only clusters with tracking on and at least one prompt are included.
+
+## Use the page
+
+<Steps>
+<Step>
+
+### Choose a window and scope
+
+Use the **Window** toggle (30 or 90 days) and the filter bar for date range, **Cluster** and **Engines**.
+
+</Step>
+<Step>
+
+### Read the stat cards
+
+| Card | Meaning |
+| --- | --- |
+| **Threads cited** | Distinct threads cited. |
+| **Citations** | Total times those threads were cited. |
+| **You are mentioned** | Threads that mention you divided by threads checked. It shows a dash until at least one check has run. |
+| **Top thread share** | Share of all Reddit citations that belong to the most cited subreddit. |
+
+</Step>
+<Step>
+
+### Check mentions
+
+Threads show **Not checked** until you click **Recheck mentions**, which checks the top 30 threads on Reddit and then refreshes the page.
+
+</Step>
+<Step>
+
+### Act on a thread
+
+Click **Draft reply** on threads that do not mention you, or **Monitor** on threads that do.
+
+</Step>
+</Steps>
+
+Example: 40 threads are cited and you have checked 20. Of those, 5 mention you, so **You are mentioned** shows 25%. The other 20 unchecked threads are left out of the percentage.
+
+## Trend chart
+
+**Threads cited vs mentions over time** has two lines. **Threads cited (cumulative %)** shows the share of the window's threads seen so far. **Mention rate %** shows mentioned over checked among those threads. You need at least two scanned days to see a trend.
+
+## Cited threads table
+
+| Column | Meaning |
+| --- | --- |
+| **#** | Rank by citations. |
+| **Thread** | Subreddit and thread title, linking to Reddit. |
+| **Cites** | Times cited and its share of all Reddit citations. |
+| **Engines** | Citations per engine. |
+| **You** | **Mentioned**, **Not yet** or **Not checked**. |
+
+The footer reads "N of M cited threads don't mention you", counting only threads confirmed as not mentioning you. Use the search box to filter by title, subreddit or link.
+
+A mention is found when your company name, domain or brand keyword appears as a whole word, in any letter case, in the post, its top comments or their replies.
+
+<Callout type="warn" title="Treat Not yet with care">
+If a thread could not be read when checked, it is recorded as not mentioning you. Click **Recheck mentions** again before acting on **Not yet**.
+</Callout>
+
+## Draft reply
+
+**Draft reply** writes a reply to that thread based on what is in it and on your company profile (positioning, tone, products, audience). You can edit it, click **Regenerate** for another take, then **Copy draft**. Post it on Reddit yourself. Optic never posts for you.
+
+Keep the reply useful and honest about your affiliation. Fill in your company profile in [Settings](/docs/product/settings) so drafts reflect how you describe yourself.
+
+## Monitor
+
+On threads that already mention you, **Monitor** opens **Engage with this thread**. Choose a sprint and click **Add to sprint** to track the thread there. If you have no sprint yet, the dialog asks you to create one first.
+
+## Subreddits that matter
+
+The side panel lists the top 10 subreddits by citations: how many threads, their share of cites, and how many of them rank in your top 10 threads.
+
+## Export
+
+**Export** downloads a CSV with rank, subreddit, title, link, citations, share, engines and mention status (mentioned, not mentioned or not checked).
+
+## Next steps
+
+<Cards>
+<Card title="Prompts" href="/docs/product/prompts" icon="MessageSquare" description="Edit the prompts that decide which threads engines cite." />
+<Card title="Settings" href="/docs/product/settings" icon="Settings" description="Fill in your company profile so drafts reflect your positioning." />
+</Cards>

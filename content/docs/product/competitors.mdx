@@ -1,0 +1,114 @@
+---
+title: Competitors
+description: Track the rivals that win AI answers, tag them by hand or detect them automatically, and compare head to head.
+icon: Swords
+---
+
+The **Competitors** tab on [Sources](/docs/product/sources) shows your share of voice against the domains AI engines cite most, the prompts where a rival beats you, and the controls to decide who counts as a rival. It honors the date range, cluster and engine filters.
+
+## Why tagging matters
+
+A domain is only shown as **Competitor** once it is on a cluster's competitor list. Until then a rival and a publisher look alike in the tables. You can tag by hand, or let **Refresh tags** detect rivals for you.
+
+Tagging `rival.com` also covers its subdomains, such as `blog.rival.com`. Tagged competitors appear as **Competitor** on the Overview and Sources, feed the **Tagged competitors** tile, and are left out of suggested outreach targets.
+
+## Sections
+
+### Share of voice leaderboard
+
+A line chart of each domain's daily share of all citations: you plus up to five of the most cited rivals. You need at least two scanned days in range to see a trend.
+
+Example: on one day the answers cite 40 distinct pages. 4 are yours, 12 are on `a.com` and 8 on `b.com`. Your point is 10%, `a.com` is 30% and `b.com` is 20%.
+
+### Head to head
+
+Pick a rival in **Rival** (it starts on the most cited domain that is not yours). The table lists prompts where that rival's share of citations is higher than yours, biggest gap first.
+
+| Column | Meaning |
+| --- | --- |
+| **Prompt** | The tracked prompt. |
+| **You** | Your share of citations on this prompt. |
+| **Them** | The rival's share. |
+
+Only each prompt's top 6 domains are considered, so if you are outside the top 6 your share shows as 0%. A prompt where you hold 12% and the rival 35% (a 23 point gap) ranks above one where you hold 20% and they hold 25%.
+
+### Rivals by cluster
+
+Each cluster's top rival and its share, for example "acme-rival.com 18%". **Tracked** means it is already on that cluster's list. Otherwise click **Track** to add it to that cluster.
+
+### Competitor alerts
+
+Compares each of the top 5 rivals' share on the first scanned day with the last, for example "5% → 8% share over 30 days". The label is **Rising** or **Falling** when the share moved by more than 0.2 points, otherwise **Steady**.
+
+### Who owns the answers
+
+The 8 most cited domains, with **Type**, **Share of voice** and **Prompts topped** (prompts where the domain is the most cited). Use **Tag as competitor** or **Untag** on a row, and **Compare** to send it to Head to head.
+
+Tagging follows the cluster filter. With **All clusters** it applies everywhere. With one cluster selected it applies only there.
+
+### New and rising domains
+
+Domains cited at least twice in this range and not at all in the previous one, with their type, citations and number of prompts.
+
+## Manage competitors
+
+**Manage competitors** (top right) edits one cluster's list at a time.
+
+<Steps>
+<Step>
+
+### Pick a cluster
+
+Each option shows how many competitors it has.
+
+</Step>
+<Step>
+
+### Add or remove domains
+
+Type a domain such as `example.com` and click **Add**. A full link is trimmed to the bare domain. Remove one with the cross beside it.
+
+</Step>
+<Step>
+
+### Save
+
+Tick **Apply this list to all clusters** to copy the list everywhere, then click **Save**.
+
+</Step>
+</Steps>
+
+You can also edit a cluster's list from [Cluster detail](/docs/product/cluster-detail).
+
+## Detect competitors automatically
+
+On the **Domains** tab of Sources, click **Refresh tags**. It runs only when you click it.
+
+Optic takes up to 60 of your most cited domains from the last 90 days that are still typed **Other**, reads each homepage where it can, and decides whether each is a direct competitor, meaning its own product or service does what you do for the same buyers. News, blogs, review sites, communities, universities and unrelated vendors are not treated as competitors. Detected competitors are added to every cluster's list, keeping what is already there.
+
+A notice summarises the result, for example "Checked 60 sites (7 could not be read): 5 competitors found (3 new)". Sites that block automated visits are judged from their name and the pages engines cited.
+
+<Callout type="warn" title="Review the result">
+Detection is a first pass by an AI model and can be wrong. Check the new rivals and **Untag** any that do not belong. If detection fails, wait a moment and try again.
+</Callout>
+
+## Common questions
+
+<Accordions>
+<Accordion title="I tagged a competitor but another cluster still shows it untagged">
+Tagging under one cluster filter only covers that cluster. Switch to **All clusters** and tag again.
+</Accordion>
+<Accordion title="Numbers differ from the Domains tab">
+This tab counts distinct cited pages and includes earlier answers from clusters whose tracking is now off. The Domains tab counts answers per domain for tracked clusters only.
+</Accordion>
+<Accordion title="A real rival shows as Other or Editorial">
+Types come from curated lists. Tag the domain yourself or run **Refresh tags**.
+</Accordion>
+</Accordions>
+
+## Next steps
+
+<Cards>
+<Card title="Sources" href="/docs/product/sources" icon="Globe" description="The full domain table, movers and your cited pages." />
+<Card title="Clusters" href="/docs/product/clusters" icon="Boxes" description="Where each cluster's competitor list lives." />
+</Cards>

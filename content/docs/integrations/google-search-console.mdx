@@ -1,0 +1,87 @@
+---
+title: Google Search Console
+description: Connect a Search Console property to Optic to see clicks, impressions, position and indexing status for your pages.
+icon: Search
+---
+
+Connecting Search Console lets Optic show how your pages perform in Google search, next to your AI visibility data. Each company has its own connection and its own selected property.
+
+## Connect
+
+<Steps>
+<Step>
+
+### Open the integration
+
+Go to **Settings → Integrations** and find the **Google Search Console** card. It shows **Not Connected** until you link an account.
+
+</Step>
+<Step>
+
+### Click Connect
+
+Google's account chooser always appears. Pick the Google account that owns or has access to your Search Console property.
+
+</Step>
+<Step>
+
+### Approve access
+
+Optic asks for read-only access to your Search Console data. When you approve, you return to Settings.
+
+</Step>
+<Step>
+
+### Confirm the property
+
+Under **Connected Site**, check the selected property. Pick a different one from the list if needed and click **Save**.
+
+</Step>
+</Steps>
+
+## How the property is chosen
+
+Optic compares the domains on your company with the properties your Google account can see. A match is selected and saved for you, and the card reads **Matched & saved** with the domain and property.
+
+If nothing matches, the card says **No match found for this company's domains** and asks you to select a property yourself. If the account has no properties, you see **No verified sites found for this account.** Connect with a different Google account in that case.
+
+## What Optic reads
+
+- **Clicks, impressions, click-through rate and average position** for your pages and for the whole site.
+- **Trends** over time, per page and sitewide.
+- **Indexing status** for published pages, so you can see which ones Google has picked up.
+
+Search Console data lags by a few days, so the most recent days can look empty or low. That is normal.
+
+## Change property or reconnect
+
+- **Change property:** pick another in **Connected Site** and click **Save**.
+- **Reconnect:** once connected, the button reads **Reconnect**. Use it to switch Google accounts or after access has expired.
+
+<Callout type="info" title="Removing the connection">
+There is no disconnect button. To fully remove Optic's access, revoke it in your Google account's security settings.
+</Callout>
+
+## Common problems
+
+<Accordions>
+<Accordion title="The property I need is not in the list">
+The Google account you signed in with is not a verified user of that property. Click **Reconnect** and choose the right account.
+</Accordion>
+<Accordion title="It says Not Connected on another device">
+The connection is saved per company, so it should show for everyone on the company. If it says **Not Connected**, nobody has finished connecting yet.
+</Accordion>
+<Accordion title="Metrics look empty for recent days">
+Search Console reports with a delay of a few days. Check again later.
+</Accordion>
+<Accordion title="Google shows a redirect error">
+The sign-in address for the site you are using has not been allowed on Optic's Google app. Contact support.
+</Accordion>
+</Accordions>
+
+## Next steps
+
+<Cards>
+  <Card title="Google Analytics" href="/docs/integrations/google-analytics" icon="ChartColumn" description="Connect GA4 for traffic and AI referrers." />
+  <Card title="Settings" href="/docs/product/settings" icon="Settings" description="Where the integration cards live." />
+</Cards>

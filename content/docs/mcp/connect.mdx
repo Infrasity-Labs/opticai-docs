@@ -1,0 +1,136 @@
+---
+title: Connect a Client
+description: Connect Claude Desktop or another AI client to Optic and check that it works.
+icon: Plug
+badge: Beta
+---
+
+Add Optic's address to your AI client, sign in once in your browser, and the client can use Optic. It takes about two minutes.
+
+## Before you start
+
+- An Optic account.
+- Your Optic URL, the address you open Optic at, such as `https://app.example.com`.
+- For Claude Desktop, Node.js installed on your computer.
+
+## Add Optic
+
+<Tabs items={['Claude Desktop', 'Other clients']}>
+<Tab value="Claude Desktop">
+
+<Steps>
+<Step>
+
+### Open the config file
+
+In Claude Desktop, go to **Settings → Developer → Edit Config**. Or open the file directly:
+
+| OS | Location |
+| --- | --- |
+| macOS | `~/Library/Application Support/Claude/claude_desktop_config.json` |
+| Windows | `%APPDATA%\Claude\claude_desktop_config.json` |
+| Linux | `~/.config/Claude/claude_desktop_config.json` |
+
+</Step>
+<Step>
+
+### Add Optic
+
+Merge this into `mcpServers`, replacing the placeholder with your Optic URL:
+
+```json title="claude_desktop_config.json"
+{
+  "mcpServers": {
+    "optic": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://YOUR-OPTIC-URL/api/mcp"]
+    }
+  }
+}
+```
+
+The setup guide in **Settings → Integrations → AI Connections (MCP)** generates this block for you.
+
+</Step>
+<Step>
+
+### Fully quit and reopen
+
+Quit from the menu bar or tray icon. Closing the window leaves the app running.
+
+</Step>
+<Step>
+
+### Sign in and allow
+
+The first time Claude uses Optic, your browser opens. Sign in to Optic if asked and click **Allow**.
+
+</Step>
+</Steps>
+
+</Tab>
+<Tab value="Other clients">
+
+Clients that support remote MCP servers with sign-in can connect directly to the URL:
+
+```json
+{
+  "mcpServers": {
+    "optic": {
+      "url": "https://YOUR-OPTIC-URL/api/mcp",
+      "type": "streamable-http"
+    }
+  }
+}
+```
+
+The exact format varies by client. Check your client's documentation for how to add a remote server, then use `https://YOUR-OPTIC-URL/api/mcp` as the address. The client opens your browser to sign in.
+
+</Tab>
+</Tabs>
+
+## Check the connection
+
+1. Open **Settings → Integrations** and find **AI Connections (MCP)**. The status shows **Online**, **Offline**, **Disabled** or **Checking**. Click **Re-check** to test again.
+2. Your app appears in **Connected apps** with its connection time and recent activity.
+3. In your client, look for Optic's tools, then ask: "Which companies do I have access to in Optic?"
+
+## Try it
+
+| Ask | What happens |
+| --- | --- |
+| "Which companies do I have access to?" | Lists your companies |
+| "Show me the GEO dashboard." | Shows citation rates and trends |
+| "List my sprints." | Lists sprints, most recent first |
+| "Create a sprint called Q2 Launch from July 1 to July 14." | Creates the sprint |
+
+## Revoke access
+
+In **Connected apps**, click **Revoke** next to an app and confirm. The app can no longer use Optic until you connect again.
+
+## Common problems
+
+<Accordions>
+<Accordion title="No tools appear">
+Make sure you fully quit and reopened the client. If it still fails, delete the `.mcp-auth` folder in your home folder to force a fresh sign-in.
+</Accordion>
+<Accordion title="The card says Disabled">
+MCP is not turned on for your workspace. Contact support.
+</Accordion>
+<Accordion title="Every request fails with an authorization error">
+Your sign-in expired or was revoked. Reconnect and click **Allow** again.
+</Accordion>
+<Accordion title="The browser says the site can't be reached after I click Allow">
+The page is trying to hand control back to your client, which may already have closed. Close the tab. If tools do not appear, check that a VPN or firewall is not blocking local connections.
+</Accordion>
+<Accordion title="Rate limit exceeded">
+You made too many requests in a short time. Wait a minute and try again.
+</Accordion>
+</Accordions>
+
+## Next steps
+
+<Cards>
+  <Card title="Tools" href="/docs/mcp/tools" icon="Wrench" description="What you can ask your AI to do." />
+  <Card title="MCP overview" href="/docs/mcp" icon="Cable" description="Security and access." />
+</Cards>

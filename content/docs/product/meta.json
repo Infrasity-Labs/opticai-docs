@@ -1,0 +1,21 @@
+{
+  "title": "Using Optic",
+  "description": "Every page of the Optic dashboard, explained.",
+  "icon": "LayoutDashboard",
+  "root": true,
+  "pages": [
+    "---Monitor---",
+    "overview",
+    "clusters",
+    "cluster-detail",
+    "prompts",
+    "engines",
+    "---Market---",
+    "sources",
+    "competitors",
+    "listicles",
+    "reddit",
+    "---Workspace---",
+    "settings"
+  ]
+}

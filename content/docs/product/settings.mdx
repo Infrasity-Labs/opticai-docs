@@ -1,0 +1,127 @@
+---
+title: Settings
+description: Manage your account, team, integrations, Slack alert rules and company profile.
+icon: Settings
+---
+
+**Settings** (bottom of the sidebar) is where you manage who is in your workspace, how you sign in, which Google properties are connected, who gets Slack alerts, and which AI apps can read your data. The tabs you will use are **Account**, **Team**, **Integrations**, **Notifications** and **Memory**.
+
+## Account
+
+| Card | What you can do |
+| --- | --- |
+| **Profile** | Change your full name. Your email is read-only. You also see how you sign in, your role in the workspace and your plan, for example "Free trial, 5 days left". |
+| **Change password** | Enter your current password and a new one of at least 8 characters. If you only sign in with Google, you see **Set a password** instead and need no current password. |
+| **Sessions** | **Sign out of all devices** ends every session, including this one. |
+| **Delete account** | Type your email to confirm, plus your password if you have one. Your login and place in the workspace are removed. The workspace and its data stay with your team. |
+
+<Callout type="info" title="Changing your password signs out other devices">
+After a password change you stay signed in here, but every other device has to sign in again.
+</Callout>
+
+If you are the only owner and others remain in the workspace, you cannot delete your account until you make someone else an owner.
+
+## Team
+
+| Role | Can do |
+| --- | --- |
+| **Owner** | Everything a member can, plus invite people, change roles, resend invitations and remove people. |
+| **Member** | See the team list. Cannot invite, change roles or remove anyone. |
+
+A workspace always keeps at least one owner, so you cannot demote or remove the last one.
+
+### How people join
+
+- **Company email:** anyone who signs up with an email on your company's domain joins automatically. They cannot be removed, so no **Remove** button is shown for them.
+- **Invitation:** for contractors, agencies or anyone on another domain.
+
+<Steps>
+<Step>
+
+### Open the Team tab
+
+Only owners see the invite form.
+
+</Step>
+<Step>
+
+### Invite by email
+
+Enter a work email, choose **Member** or **Owner**, and click **Send invite**. Personal email addresses are not accepted, and an email already in a workspace cannot be invited again.
+
+</Step>
+<Step>
+
+### Check status
+
+The person shows an **Invited** badge until they verify their email. If the invitation email could not be sent, you see a warning. Click **Resend**.
+
+</Step>
+</Steps>
+
+Removing someone unassigns the topics and sprints they owned. You cannot remove yourself from this tab.
+
+## Integrations
+
+**Google Search Console** and **Google Analytics 4**: click **Connect** (or **Reconnect**), approve access in Google, then choose the site or property and click **Save**. Optic preselects a property that matches your company domain when it finds one. Setup details are in [Google Search Console](/docs/integrations/google-search-console) and [Google Analytics](/docs/integrations/google-analytics).
+
+### AI Connections (MCP)
+
+Shows the address to paste into your AI app, a health indicator with **Re-check**, and a **Connect Claude Desktop** guide that takes about two minutes. The connections table lists:
+
+| Column | Meaning |
+| --- | --- |
+| **App** | The AI app you connected. |
+| **Connected** | When it was first connected. |
+| **Active tokens** | Your current active sign-ins for that app. |
+| **24h calls** | Requests the app made in the last 24 hours. |
+| **Last used** | When it last used its access. |
+
+**Revoke** cuts off that app for you. Access stops within moments, and you can reconnect later. See [MCP](/docs/mcp) and [Connect your AI app](/docs/mcp/connect).
+
+## Notifications
+
+Send alerts about your AI visibility to Slack. See [Slack](/docs/integrations/slack) for the integration itself.
+
+<Steps>
+<Step>
+
+### Connect Slack
+
+Click **Add to Slack** and authorize. Rules are unavailable until Slack is connected. Afterwards, **Change channel** picks where alerts post and **Disconnect** removes the connection.
+
+</Step>
+<Step>
+
+### Create a rule
+
+On **Rules**, click **New Rule**. Choose a **Cluster** and a **Trigger**. For a citation rate drop, also pick a **Threshold** of 5, 10, 15 or 20 percent. Click **Create rule**.
+
+</Step>
+<Step>
+
+### Review history
+
+Open **History** to see the last 50 alerts sent, each marked high, medium or low severity.
+
+</Step>
+</Steps>
+
+| Trigger | Fires when |
+| --- | --- |
+| **Citation rate drop** | The cluster's citation rate falls by at least the threshold compared with the last scan. For example, from 40% to 34% is a 15% drop. |
+| **Competitor gains citation** | A tracked competitor is cited where you were not. |
+| **Fell out of top 3** | You drop below rank 3 or lose the citation entirely. |
+
+## Memory
+
+**Memory** holds your company profile: overview, positioning, target audience, tone and voice, products and services, industries, use cases and a docs summary. Click **Refresh from site** to have Optic read your website and fill the fields, then edit and **Save**. A **Latest performance digest** appears when one is available.
+
+This profile is context for drafting features such as [Reddit](/docs/product/reddit) replies. It is not used when Optic checks whether engines cite you.
+
+## Next steps
+
+<Cards>
+<Card title="Connect your AI app" href="/docs/mcp/connect" icon="Bot" description="Set up Optic in Claude or another MCP client." />
+<Card title="Slack" href="/docs/integrations/slack" icon="Bell" description="Get alerts in the channel your team already uses." />
+</Cards>

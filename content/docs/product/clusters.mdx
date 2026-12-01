@@ -1,0 +1,111 @@
+---
+title: Clusters
+description: Create and manage the topic clusters Optic scans, and read each cluster's status.
+icon: Boxes
+---
+
+A **cluster** is a topic you want AI engines to cite you for, such as "Developer observability". It holds the prompts Optic asks each engine, the domains that count as you, and the rivals you compare against. Optic scans only clusters with **Auto-monitor** on.
+
+## Where to find clusters
+
+| Place | What you get |
+| --- | --- |
+| Sidebar **Monitor** → **Clusters** | Opens your top performing cluster. The badge shows how many clusters are active. |
+| [Overview](/docs/product/overview) → **Clusters at a glance** | One row per tracked cluster with citation rate, change, share of voice and top rival. |
+| Overview title row | **Add cluster** and **Generate prompts**. |
+| [Cluster detail](/docs/product/cluster-detail) header | **Manage prompts**, **Add prompts** and the actions menu (three dots). |
+
+The sidebar entry opens the tracked cluster with the highest citation rate. If none has data yet it opens the first tracked cluster, and with none tracked it takes you to **Clusters at a glance**.
+
+## Add a cluster
+
+<Steps>
+<Step>
+
+### Open the dialog
+
+On the Overview, click **Add cluster**.
+
+</Step>
+<Step>
+
+### Fill in the fields
+
+| Field | What to enter |
+| --- | --- |
+| **Name** | At least 2 characters. |
+| **ID** | Created from the name and used in the page address. You can edit it, but it must be unique. |
+| **Target domain** | Your site, for example `example.com`. Answers that cite it count as you. Prefilled with your company domain. |
+| **Description (optional)** | What the cluster covers. |
+
+</Step>
+<Step>
+
+### Add prompts and turn tracking on
+
+A new cluster has no prompts and tracking off. Add prompts, then turn **Auto-monitor** on from the actions menu or with **Turn tracking on** on the cluster page. Until then it sits under **Needs setup** and adds nothing to your numbers.
+
+</Step>
+</Steps>
+
+**Generate prompts** reads your sitemap and creates topic clusters with prompts for you. It can take up to a minute, and you can edit or delete everything it creates.
+
+## The actions menu
+
+| Item | What it does |
+| --- | --- |
+| **Manage prompts** | Search, edit, delete and add prompts. Editing a prompt starts a fresh history for it. |
+| **Add prompts** | Add one prompt, or paste a list with one per line. Bullets and numbering are removed, duplicates are skipped, and you can paste up to 100 at once. |
+| **Edit competitors** | Domains tagged as rivals in this cluster. A checkbox applies the list to all clusters. |
+| **Edit target domains** | The domains that count as you in this cluster. |
+| **Turn Auto-monitor on** / **off** | Starts or stops scanning. Past answers stay and still count. |
+| **Delete cluster…** | Type the cluster name to confirm. Permanently deletes the cluster, its prompts and all its results. |
+
+<Callout type="warn" title="Limit: 40 prompts per cluster">
+A cluster holds at most 40 prompts. To track more topics, create another cluster.
+</Callout>
+
+## Cluster status
+
+Each cluster gets one status for the selected date range.
+
+| Status | Meaning |
+| --- | --- |
+| **Leading** | Cited in 40% or more of answers. |
+| **Growing** | Cited in 15% to under 40%. |
+| **Needs work** | Cited in under 15%. |
+| **Check target** | Cited in under 2% of answers, yet your domain holds 2% or more of citations and ranks top 3. Your target domain probably does not match how your site is cited, so the numbers are understated. |
+| **No data** | No answers in the range. |
+
+### Worked example
+
+Cluster "Pricing": 40 answers, 14 cited.
+
+- Citation rate: 14 / 40 = 35.0%, so the status is **Growing**.
+- To be **Leading** it needs 16 or more cited answers (40%).
+- If it showed 0 cited of 40 but your domain held 6% of citations and ranked #2, the status would be **Check target**.
+
+## Needs setup
+
+A cluster is tracked when Auto-monitor is on and it has at least one prompt. Others appear under **Needs setup** with a reason: **No prompts yet** (add some) or **Tracking is off** (turn Auto-monitor on). A cluster with tracking off keeps its old numbers and shows a notice that no new scans are running.
+
+## Gotchas
+
+<Accordions>
+<Accordion title="I added prompts but see no data">
+Prompts get answers on the next scan, and only when Auto-monitor is on. Scans run every other day. Until then the prompt shows **Not scanned yet**.
+</Accordion>
+<Accordion title="I edited a prompt and its history vanished">
+Editing starts a fresh history. Add a new prompt instead if you want to keep the old one.
+</Accordion>
+<Accordion title="Deleting a cluster removed my numbers">
+Deleting cannot be undone. Turn Auto-monitor off to stop scanning while keeping history.
+</Accordion>
+</Accordions>
+
+## Next steps
+
+<Cards>
+<Card title="Cluster detail" href="/docs/product/cluster-detail" icon="Layers" description="Read one cluster prompt by prompt." />
+<Card title="Competitors" href="/docs/product/competitors" icon="Swords" description="Tag the rivals each cluster compares you against." />
+</Cards>

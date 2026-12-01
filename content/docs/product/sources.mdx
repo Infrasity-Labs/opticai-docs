@@ -1,0 +1,107 @@
+---
+title: Sources
+description: See which websites AI engines cite when they answer your prompts, and which of your own pages get picked up.
+icon: Globe
+---
+
+**Sources** (under **Market** in the sidebar) ranks every website that appears in AI answers to your tracked prompts. Use it to see who owns the answers, which publishers to approach, and which of your pages earn citations.
+
+Rivals have their own tab on the same page. See [Competitors](/docs/product/competitors).
+
+## What you see
+
+At the top, four tiles:
+
+| Tile | Meaning |
+| --- | --- |
+| **Your share** | Your citations as a share of the citations held by the 20 most cited domains. The footer shows your rank, for example "#4 of 214". |
+| **Top rival** | The most cited domain that is not you, with its share and citation count. |
+| **Tagged competitors** | How many cited domains you have marked as **Competitor**. |
+| **New domains** | Domains that started appearing in answers this period. |
+
+Below are three tabs: **Domains**, **Competitors** and **Your pages**. Use the filter bar for cluster and date range, and **Export** to download the active tab as a CSV.
+
+## What a citation means here
+
+A **citation** is one answer that cites at least one page on a domain. An answer with three Reddit links counts once for `reddit.com`.
+
+| Column | Meaning |
+| --- | --- |
+| **Citations** | Answers that cite the domain. |
+| **Share** | The domain's citations divided by the citations of the 20 most cited domains. |
+| **Retrieved** | Answers citing the domain divided by all answers checked. |
+| **Prompts** | How many of your prompts the domain appeared for, for example 6 / 20. |
+| **30d change** | Citations in this range minus the same-length range before it. It follows the range you picked. A dash means there is no earlier data. |
+
+### Worked example
+
+You pick 30 days and 120 answers were checked. `reddit.com` is cited in 30 of them. The 20 most cited domains hold 400 citations in total. You are cited in 36 answers. The 30 days before, `reddit.com` was cited in 22 answers.
+
+| Figure | Calculation | Result |
+| --- | --- | --- |
+| Retrieved for reddit.com | 30 / 120 | 25.0% |
+| Share for reddit.com | 30 / 400 | 7.5% |
+| Change for reddit.com | 30 − 22 | +8 |
+| Your share | 36 / 400 | 9.0% |
+
+## Domains tab
+
+A ranked table of the most cited domains, 20 per page. Your own domain is highlighted. Each row shows the **Source**, its **Domain type**, your own **Domain tags**, and the columns above.
+
+Use **Search domains or tags** to find a domain, **Domain types** to filter by type, and **Add tags** on a row to label it (up to 24 characters). Tags are saved in your browser only, so teammates do not see them.
+
+### Domain types
+
+| Type | What it covers |
+| --- | --- |
+| **You** | Your own domains. |
+| **Competitor** | Domains you or Optic have marked as rivals. |
+| **Related** | The same brand name on another extension, such as `acme.io` when you are `acme.com`. |
+| **Editorial** | News sites, blogs and publications. |
+| **UGC** | Communities, social and review sites such as Reddit, Medium and G2. |
+| **Reference** | Docs, wikis and knowledge bases. |
+| **Corporate** | Vendor and infrastructure sites. |
+| **Institutional** | Education, standards bodies and government. |
+| **Other** | Anything not yet sorted. |
+
+Very large platforms such as Wikipedia, Google and Stack Overflow are left out of every citation table so they do not skew the shares.
+
+### Panels under the table
+
+- **Domain types**: share of citations by type.
+- **Domain movers**: tabs **Top**, **New**, **Rising** and **Losing**. **New** means cited at least twice now and not at all in the previous range.
+- **Your tags**: how many domains carry each tag.
+- **Listing gaps**: a button such as "12 listicles skip you" that opens [Listicles](/docs/product/listicles).
+
+**Refresh tags** asks Optic to sort unlabeled domains and mark likely competitors. See [Competitors](/docs/product/competitors).
+
+## Your pages tab
+
+Your most cited pages, with versions that differ only by `www`, tracking parameters or a `#` fragment merged into one. You see each **Page**, its **Citations** and its **Avg pos**.
+
+The **Owned vs third party** panel shows how much of the citation volume is yours versus other sites, and which formats those other sites use (Listicle, Explainer, How-to, Comparison). If none of your pages were cited, you see "None of your pages were cited in this range."
+
+<Callout type="info" title="What is included">
+Only clusters with tracking on and at least one prompt are counted here. Domains and Your pages use the 7, 30 or 90 day presets and ignore the engine filter. The Competitors tab also accepts custom dates and engines.
+</Callout>
+
+## Common questions
+
+<Accordions>
+<Accordion title="Wikipedia or Stack Overflow is missing">
+Large platforms are removed from all citation tables on purpose.
+</Accordion>
+<Accordion title="My share differs from the Overview">
+The Overview counts distinct cited pages across all answers. Sources counts answers that cite a domain, against the top 20 domains. They answer different questions.
+</Accordion>
+<Accordion title="My tags disappeared">
+Tags are stored in your browser. Clearing site data or switching browsers removes them.
+</Accordion>
+</Accordions>
+
+## Next steps
+
+<Cards>
+<Card title="Competitors" href="/docs/product/competitors" icon="Swords" description="Share of voice, head to head and rival tagging." />
+<Card title="Listicles" href="/docs/product/listicles" icon="ListOrdered" description="Third-party list pages that skip you." />
+</Cards>

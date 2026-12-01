@@ -1,0 +1,12 @@
+{
+  "title": "Integrations",
+  "description": "Connect Search Console, Analytics, Slack and your CMS.",
+  "icon": "Plug",
+  "root": true,
+  "pages": [
+    "google-search-console",
+    "google-analytics",
+    "slack",
+    "content-sources"
+  ]
+}

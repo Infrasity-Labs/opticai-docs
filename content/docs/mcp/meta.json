@@ -1,0 +1,11 @@
+{
+  "title": "MCP server",
+  "description": "Use Optic from Claude Desktop, IDEs and custom agents.",
+  "icon": "Bot",
+  "root": true,
+  "pages": [
+    "index",
+    "connect",
+    "tools"
+  ]
+}

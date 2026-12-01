@@ -1,0 +1,94 @@
+---
+title: Content Sources
+description: Connect your blog so Optic imports your published posts as topics.
+icon: Rss
+---
+
+A content source points Optic at a blog you already publish. Optic finds your posts, reads each page, and lets you import them into a sprint as published topics. Connected sources keep themselves up to date.
+
+<Callout type="info">
+The blog sources page is only available to some accounts.
+</Callout>
+
+## What kinds of blogs work
+
+Optic works out how to list your posts automatically. It supports:
+
+- **Hashnode**, **Ghost** and **Webflow** blogs.
+- **WordPress** blogs.
+- Any blog with a **sitemap** or an **RSS or Atom feed**.
+- Blogs with numbered listing pages (page 1, 2, 3 and so on).
+- As a last resort, blogs that need JavaScript to show their posts.
+
+Enter your blog address, such as `https://example.com/blog`. Only posts under that path are kept. If you enter just the domain, Optic looks for a blog section such as blog, articles, news, resources or guides.
+
+Use a public address. Local addresses and raw IP addresses are rejected.
+
+## Add a source
+
+<Steps>
+<Step>
+
+### Check the blog
+
+Enter the blog URL and let Optic check it. You see how it found your posts, how many it found, and a few sample posts.
+
+</Step>
+<Step>
+
+### Add the source
+
+In **Add Blog Source**, give it a name and confirm the URL. A first sync starts right away. Adding the same URL twice for one company is not allowed.
+
+</Step>
+<Step>
+
+### Import the posts
+
+Select discovered posts, choose a sprint, and import them. Each becomes a topic with status **Published**, linked to the post URL and dated with its publish date.
+
+</Step>
+</Steps>
+
+## What Optic keeps for each post
+
+Title, address, description, word count, headings, author, categories and tags, publish and update dates, and link counts. Each post is marked **discovered**, **imported**, **skipped** or **error**.
+
+Posts shorter than your minimum word count are **skipped**. Pages that fail to load show **error** with the reason.
+
+## Source settings
+
+| Setting | What it does |
+| --- | --- |
+| Sync frequency | **Manual**, **Daily** or **Weekly**. |
+| URL include and exclude patterns | Keep or drop posts by address. |
+| Minimum word count | Skip short pages. |
+| Default sprint and auto-import | Import new posts into a sprint on each sync. |
+| Sync enabled | Turn scheduled syncing on or off. |
+
+You can also trigger a sync yourself at any time. The sync status is **success**, **partial** (some pages failed) or **error**.
+
+<Callout type="info" title="Dates look the same">
+If most posts share one publish date, Optic treats the dates as site rebuild dates and reads real dates from the pages instead.
+</Callout>
+
+## Common problems
+
+<Accordions>
+<Accordion title="Nothing was found">
+Give Optic your sitemap or feed address directly. For blogs that only show posts with JavaScript, turn on the option for JavaScript-rendered sites.
+</Accordion>
+<Accordion title="Sync status says partial or error">
+Some pages failed to load. The source shows the reason. Sync again later.
+</Accordion>
+<Accordion title="A Ghost blog finds no posts">
+Ghost needs its Content API key. Optic reads it from the page when it is exposed; otherwise add it to the source.
+</Accordion>
+</Accordions>
+
+## Next steps
+
+<Cards>
+  <Card title="Cluster detail" href="/docs/product/cluster-detail" icon="Layers" description="See how topics perform in AI answers." />
+  <Card title="Settings" href="/docs/product/settings" icon="Settings" description="Manage integrations and notifications." />
+</Cards>

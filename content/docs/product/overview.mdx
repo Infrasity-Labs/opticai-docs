@@ -1,0 +1,141 @@
+---
+title: Overview
+description: See how often AI answer engines cite you across all clusters, and what to fix next.
+icon: Eye
+---
+
+The **Overview** is the home page of your dashboard (sidebar: **Monitor** → **Overview**). It answers four questions across every cluster you track: how often AI engines cite you, where you are strongest, where you are losing, and what to do about it.
+
+<Callout type="info" title="These numbers are samples">
+Every figure comes from AI answers collected by regular scans. They estimate what engines say for your tracked prompts, not what everyone searches. Scans run every other day, so a 7 day range holds about 3 to 4 scan days.
+</Callout>
+
+## Key terms
+
+| Term | Meaning |
+| --- | --- |
+| **Prompt checked** | One engine's answer to one prompt in one scan. |
+| **Cited** | The answer links to a page on your domain. A page of yours listed only as a background source, without the answer naming your company, does not count. |
+| **Citation** | One distinct page URL mentioned in an answer. Share of voice counts citations, not answers. |
+| **Position** | Where your link ranks in a cited answer. Lower is better. |
+
+## Header and filters
+
+The top bar has a filter bar and a **Scan health** pill. The filter bar sets the scope for the whole page:
+
+- **All clusters**: one cluster or all of them.
+- **Last 7 days**: a quick range or a custom one. The calendar marks days that have scans.
+- **Engines**: which AI engines to include.
+- **All filters**: cluster and engines in one popover, with **Reset filters**.
+
+Changes are compared with the equally long period right before your range.
+
+The **Scan health** pill is green ("all clear") or yellow with a count of issues. Click it to jump to **Needs attention**.
+
+| Button | What it does |
+| --- | --- |
+| **Export** / **Export CSV** | Downloads the clusters table: cluster, prompts, prompts checked, citation rate, share of voice, average position, top rival and status. Only tracked clusters are included. |
+| **Generate prompts** | Reads your sitemap and creates topic clusters with prompts. It can take up to a minute. You can edit or delete anything it creates. |
+| **Add cluster** | Opens the dialog to create a cluster. See [Clusters](/docs/product/clusters). |
+
+## Summary
+
+A short sentence written from your numbers, for example "Acme is cited in 25% of the AI answers checked across 3 active clusters. Pricing is strongest at 41%." Under it are three cards you can click:
+
+- **Strongest cluster**: the highest citation rate.
+- **Needs the most work**: the lowest citation rate. Only shown when at least two clusters qualify.
+- **Biggest content gap**: the top content suggestion, with how many prompts cite you in 10% or fewer of answers.
+
+A cluster needs at least 10 prompts checked to be strongest or weakest.
+
+## The headline numbers
+
+| Tile | Meaning |
+| --- | --- |
+| **Citation rate** | Cited answers divided by answers checked. The small `±` is the margin of error. The change versus the previous period is labelled **Real change** or **Within noise**. |
+| **Share of voice** | Your citations divided by all citations. The footer shows your rank among cited domains. |
+| **Avg position** | Average best rank when you are cited. Lower is better. |
+| **Prompts moving up** | Prompts that improved since their cluster's previous scan. The red number is prompts that dropped. |
+| **Prompts tracked** | Prompts in clusters with tracking on, plus how many clusters and engines. |
+
+### Worked example
+
+Last 7 days: 120 answers, 30 cited. The 7 days before: 100 answers, 18 cited.
+
+| Metric | Calculation | Result |
+| --- | --- | --- |
+| Citation rate | 30 / 120 | 25.0% |
+| Previous rate | 18 / 100 | 18.0% |
+| Change | 25.0 − 18.0 | +7.0 points |
+| Real change? | With this few answers the gap could be chance | **Within noise** |
+| Share of voice | 54 of 600 citations are yours | 9.0% |
+| Share of voice rank | Two rivals have more than 54 citations | #3 |
+
+Rank is one plus the number of domains with more citations than you. The **Real change** chip appears only when the change is bigger than random variation, and is hidden when the previous period has fewer than 10 answers.
+
+## Citation timeline
+
+Four tiles summarize the scanned days: **Days cited**, **Longest uncited stretch**, **First cited** and **Change in citation rate** (second half of the range versus the first half). The chart below switches between **Total** and **By engine**, and between **Citation rate**, **Position** and **Share of voice**. Click a dot to filter the whole page to that day.
+
+## Clusters at a glance
+
+One row per tracked cluster. Click a row to open [Cluster detail](/docs/product/cluster-detail).
+
+| Column | Meaning |
+| --- | --- |
+| **Cited** | The cluster's citation rate with its margin of error. |
+| **Change** | Points versus the previous period, muted when it is within noise. |
+| **Prompt health** | Prompts split into owned, cited not first, dropped and never cited. See [Prompts](/docs/product/prompts). |
+| **Share of voice**, **Avg pos** | The same measures, for this cluster. |
+| **Top rival** | The competitor domain with the most citations in the cluster. |
+
+## Who owns the answers
+
+The top 8 domains by share of citations, marked as you, a competitor or other. **All N domains** opens [Sources](/docs/product/sources).
+
+## Do these next
+
+Up to five suggested actions, most urgent first. Three show until you click **All N actions**. Typical ones:
+
+- **Fix target domain**: your cluster shows near 0% cited but your domain still holds a share of citations. Your target domain is probably set wrong.
+- **Set up untracked clusters**: clusters with no prompts or tracking off.
+- **Create brief**: prompts of one kind (pricing, how-to, best-of) where you are cited in 10% or fewer of answers.
+- **Plan outreach**: the third-party sites cited most on those weak prompts.
+
+## What moved since last run
+
+Compares each cluster's latest scan with the one before. Tabs: **Gained**, **Dropped** and **Never cited** (at least 3 answers, none citing you). A cluster needs two scans before anything shows.
+
+## Needs attention
+
+Problems that make your numbers less reliable: a wrong target domain, your own pages counted as separate URLs because of `www` or tracking parameters, clusters not tracked, no scan in the last 5 days, and engines with too few answers (marked **Low data**).
+
+## Pages and engines
+
+- **Your most cited pages**: your cited URLs, with `www` and tracking variants merged.
+- **Owned vs third party**: your share of citations versus other sites, and the formats those sites are cited in (Listicle, Explainer, How-to, Comparison).
+- **How each engine picks sources**: one card per engine with citation rate, trend, top source and your top page type. See [Engines](/docs/product/engines).
+
+## Gotchas
+
+<Accordions>
+<Accordion title="The page says no AI answers were checked">
+No scan finished in your range. Pick a range with scanned days, or wait for the next scan. New clusters start with tracking off, so nothing is scanned until you turn it on.
+</Accordion>
+<Accordion title="A cluster shows about 0% but my domain is a top source">
+That is the **Check target** status. The cluster's target domain does not match how your site is cited. Fix it with **Edit target domains** in the cluster menu.
+</Accordion>
+<Accordion title="An engine is missing">
+Google AI Overview, Copilot and Grok are only available to some accounts. ChatGPT, Claude, Gemini and Perplexity are tracked for everyone.
+</Accordion>
+<Accordion title="Numbers differ from the Sources page">
+Overview share of voice counts distinct pages per answer. Sources counts answers that cite a domain. See [Sources](/docs/product/sources).
+</Accordion>
+</Accordions>
+
+## Next steps
+
+<Cards>
+<Card title="Clusters" href="/docs/product/clusters" icon="Boxes" description="Add, scan and manage the topics you track." />
+<Card title="Cluster detail" href="/docs/product/cluster-detail" icon="Layers" description="One cluster in depth, prompt by prompt." />
+</Cards>

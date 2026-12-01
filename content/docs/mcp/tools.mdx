@@ -1,0 +1,167 @@
+---
+title: Tools
+description: Everything you can ask your AI assistant to do in Optic, grouped by area.
+icon: Wrench
+badge: Beta
+---
+
+Optic gives your AI assistant 79 tools. You never pick one yourself. Ask in plain language and the assistant chooses the right tool.
+
+## How to read the tables
+
+- **Read** tools only look at data. Many return the same stored numbers you see in the dashboard.
+- **Change** tools create or modify something.
+- **Confirm** means the assistant shows a preview first and only goes ahead when you approve.
+- **Live** tools do fresh work when asked, such as checking Reddit or auditing a page.
+
+Regular users always work in their own company.
+
+## Companies
+
+| Tool | What it does | Type |
+| --- | --- | --- |
+| `list_companies` | Lists the companies you can access. | Read |
+| `get_company` | Shows one company by id, name or domain. | Read |
+
+## Sprints
+
+| Tool | What it does | Type |
+| --- | --- | --- |
+| `list_sprints` | Lists sprints, most recent first. | Read |
+| `get_sprint` | Shows one sprint with its owner and topics. | Read |
+| `get_sprint_topics` | Lists the topics in a sprint. | Read |
+| `get_sprint_metrics` | Pageviews, sessions, clicks and impressions for a sprint. | Read |
+| `get_sprint_analytics` | Changes in clicks, impressions, click-through rate and position. | Read |
+| `get_sprint_intelligence` | Saved AI recommendations and themes for a sprint. | Read |
+| `get_sprint_cluster` | The most recent saved topic grouping for a sprint. | Read |
+| `get_sprint_recommendations` | The most recent saved recommendations. | Read |
+| `get_sprint_keyword_positions` | Saved keyword rankings for a sprint's topics. | Read |
+| `create_sprint` | Creates a sprint. | Change |
+| `update_sprint` | Edits a sprint. | Change, confirm |
+| `delete_sprint` | Deletes a sprint and unlinks its topics. | Change, confirm |
+
+## Topics
+
+| Tool | What it does | Type |
+| --- | --- | --- |
+| `list_topics` | Lists topics, filtered by status, sprint, content hub or search volume. | Read |
+| `get_topic` | Shows one topic with its sprint and author. | Read |
+| `create_topic` | Creates a topic. | Change |
+| `move_topic` | Moves a topic to another sprint, or removes it from its sprint. | Change |
+| `update_topic` | Edits a topic. | Change, confirm |
+| `delete_topic` | Deletes a topic. | Change, confirm |
+
+## AI visibility (GEO)
+
+| Tool | What it does | Type |
+| --- | --- | --- |
+| `get_geo_overview` | The overview page: headline, key numbers and citation trend. | Read |
+| `get_geo_dashboard` | Citation rate, share of voice, rank and daily trend per cluster. | Read |
+| `list_geo_clusters` | Lists all clusters with their competitors. Good first call. | Read |
+| `get_cluster_prompt_breakdown` | Per-prompt citation rate, share of voice and rank. | Read |
+| `get_cluster_citation_trends` | Citation trend over time, split by engine. | Read |
+| `get_cluster_content_and_sources` | Which content types and platforms get cited. | Read |
+| `get_geo_prompt_detail` | One prompt in depth: stats, why you are losing, suggested fix. | Read |
+| `get_prompt_content` | Which of your pages are mapped to each prompt. | Read |
+| `get_geo_engines` | Coverage by AI engine. | Read |
+| `get_geo_listicles` | Roundup pages that engines cite, and whether you are on them. | Read |
+| `list_citation_domains` | Websites that engines cited in recent checks. | Read |
+| `list_geo_competitors` | Competitors that appear in share-of-voice data. | Read |
+| `list_geo_recommendations` | Prioritized content-gap recommendations. | Read |
+| `get_pub_ai_overviews` | Saved Google AI Overview appearances for your tracked pages. | Read |
+| `get_page_titles` | Tracked publication pages with their cluster and platform. | Read |
+| `get_cluster_reddit_threads` | Reddit threads discussing each prompt in a cluster. | Read |
+| `get_cluster_reddit_citations` | Reddit threads that engines cite. Re-checks Reddit by default. | Live |
+| `get_geo_audit` | The most recent saved audit for a URL. | Read |
+| `validate_geo_audit` | A saved audit reduced to score and checks. | Read |
+| `run_geo_audit` | Audits a URL now. | Live |
+| `create_geo_cluster` | Creates an empty cluster. | Change |
+| `add_geo_cluster_prompts` | Adds prompts to a cluster. Duplicates are skipped. | Change |
+
+## Publishing recommendations
+
+| Tool | What it does | Type |
+| --- | --- | --- |
+| `get_distribution_overview` | Every scanned topic and platform recommendation. | Read |
+| `get_distribution_scans` | Scans for a company or sprint, with scores and citations. | Read |
+| `get_distribution_recommendation` | One recommendation with its platform status. | Read |
+| `scan_distribution_topic` | Scans a sprint's topics or one keyword. | Change |
+| `decide_distribution_recommendation` | Approves, adds to a sprint, or rejects a recommendation. | Change |
+| `check_distribution_llm_citation` | Checks whether AI engines cite a recommendation. | Change |
+
+## Dashboard and reports
+
+| Tool | What it does | Type |
+| --- | --- | --- |
+| `get_dashboard_snapshot` | Topic counts by status and recent publishing. | Read |
+| `get_intent_score` | Current search intent score and trend. | Read |
+| `get_freshness_audit` | Topics grouped by how stale their content is. | Read |
+| `get_insights_sprints` | Sprint topic and publish counts with performance. | Read |
+| `get_sprint_performance` | Publish rates and search totals per sprint. | Read |
+| `get_mis_paths` | The URL paths you track in reporting. | Read |
+| `get_mis_rows` | Performance of published URLs with changes. | Read |
+| `get_marketing_mis` | Totals: published, clicks, impressions, cadence. | Read |
+| `get_checklist` | Unindexed pages, meta tag issues and more for a company. | Read |
+
+## Coach
+
+| Tool | What it does | Type |
+| --- | --- | --- |
+| `get_coach_report` | The latest growth coach report. | Read |
+| `get_coach_themes` | Content hubs and how many topics each holds. | Read |
+| `get_coach_fixes` | Topics losing position or click-through rate. | Read |
+| `get_coach_what_worked` | Topics with the biggest gains. | Read |
+| `get_coach_sprint_positives` | Topics trending up in each sprint. | Read |
+
+## Integrations and settings
+
+| Tool | What it does | Type |
+| --- | --- | --- |
+| `list_ga_properties` | GA4 properties set up for the company. | Read |
+| `get_ga_referrers` | Top referrer sources. | Read |
+| `get_ga_landing_pages` | Landing-page performance. | Read |
+| `get_ga_ai_referrers` | Traffic from AI engines. | Read |
+| `list_gsc_sites` | Search Console sites set up for the company. | Read |
+| `get_gsc_data` | Search Console metrics for a topic or company. | Read |
+| `get_gsc_sitewide` | Sitewide Search Console metrics. | Read |
+| `get_settings` | Company settings, optionally filtered by name. | Read |
+| `set_ga_property` | Sets the GA4 property. | Change, confirm |
+| `set_integration_defaults` | Sets the default GA4 property and Search Console site. | Change, confirm |
+| `update_settings` | Updates one company setting. | Change, confirm |
+
+See [Google Analytics](/docs/integrations/google-analytics) and [Google Search Console](/docs/integrations/google-search-console).
+
+## Research, mapping and scope
+
+| Tool | What it does | Type |
+| --- | --- | --- |
+| `reddit_scout_search` | Saved Reddit analyses, or results for one keyword. | Read |
+| `get_keyword_volume` | Saved monthly search volume for topic keywords. | Read |
+| `get_cluster_mapping` | Your manually defined content clusters. | Read |
+| `get_scope` | Delivered versus quota per deliverable for a sprint. | Read |
+| `list_scope_history` | Scope trend across recent sprints. | Read |
+| `get_scope_config` | Monthly targets and rollover settings. | Read |
+
+## Confirmation
+
+Seven tools need your approval: `update_sprint`, `delete_sprint`, `update_topic`, `delete_topic`, `update_settings`, `set_ga_property` and `set_integration_defaults`. Without approval they only show a preview. Your AI client may also show its own approval prompt.
+
+<Callout type="idea">
+Creating things and moving topics do not ask for confirmation. Only overwriting and deleting do.
+</Callout>
+
+## Common errors
+
+| Message | What it means |
+| --- | --- |
+| Forbidden | You do not have access to that company. |
+| Not found | The record or tool does not exist. |
+| Validation | The request was incomplete or invalid. |
+| Rate limited | Too many requests. Wait and retry. |
+
+## Next steps
+
+<Cards>
+  <Card title="Connect a client" href="/docs/mcp/connect" icon="Plug" description="Get these tools into Claude." />
+  <Card title="MCP overview" href="/docs/mcp" icon="Cable" description="What you can ask and how access works." />
+</Cards>

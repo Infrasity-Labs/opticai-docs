@@ -1,0 +1,122 @@
+---
+title: Quickstart
+description: Create an account, walk through the signup wizard and run your first AI visibility scan in about ten minutes.
+icon: Rocket
+---
+
+This page walks you through the signup wizard, step by step, with the limits you will see along the way. You need a work email and the domain of the company you want to track.
+
+## Before you start
+
+- Use a work email. Personal providers such as Gmail, Yahoo, Outlook, iCloud and Proton are rejected with "Please use your work email to sign up."
+- Your website must be public. Optic reads it to find topics.
+- A new workspace starts on a free trial that lasts 4 days.
+
+<Steps>
+<Step>
+
+### Create your account
+
+Enter your **Full name**, **Work email** and a password of at least 8 characters, then select **Create account**. Some accounts also see **Continue with Google**.
+
+Optic emails you a verification link, valid for 24 hours. You cannot sign in until you open it. If you lose it, submit the sign-up form again and a new link is sent (wait a minute between attempts). After verifying, sign in and the wizard opens.
+
+</Step>
+<Step>
+
+### Enter your website
+
+Under **What's your website?**, type your domain, for example `acme.dev`, and select **Read my site**. This usually takes 15 to 30 seconds.
+
+You then see a **Brand name** field, prefilled from the domain (up to 80 characters), and how many topics were found. Correct the brand name if needed, because Optic looks for this name in answers. Select **Continue**.
+
+If your company already has a workspace, you can only join with an email on the same domain or an invitation from the owner.
+
+</Step>
+<Step>
+
+### Pick topics
+
+Under **What should AI recommend you for?**, tick up to 4 topics. Each one is tagged **Strong presence**, **Opportunity** or **Blind spot**. Each topic becomes one cluster with 5 suggested prompts.
+
+</Step>
+<Step>
+
+### Review prompts
+
+Under **Review the prompts we'll track** you get one tab per topic. The free trial tracks 2 prompts per topic. The first two start ticked, and ticking a third is refused.
+
+You can:
+
+- Untick a prompt to swap another in.
+- Edit a prompt (up to 200 characters). **Enter** saves, **Escape** cancels.
+- Add your own prompts. Duplicates are ignored.
+
+Every topic needs at least one ticked prompt.
+
+While you review, Optic quickly asks ChatGPT your first prompts to find likely rivals. Nothing from that check is saved.
+
+</Step>
+<Step>
+
+### Choose competitors
+
+Under **Who do AI engines compare you with?**, you see the brands that came up most often. Social sites, editorial sites and documentation sites are filtered out. 5 start ticked.
+
+Add your own with **Add**. You can select up to 10, or choose **Skip for now**. Competitors are applied to all the topics you created.
+
+</Step>
+<Step>
+
+### Start the scan
+
+Under **Ready to scan**, you see the engines on your account and a sum like prompts × engines = answers. A new account uses 4 engines: ChatGPT, Claude, Gemini and Perplexity. Copilot and Grok appear locked as **Comes with premium**.
+
+Select **Start my first scan**.
+
+</Step>
+<Step>
+
+### Watch the scan
+
+A progress bar counts answers as they arrive, each engine shows its own progress, and a **Coming in now** feed shows each answer as cited or not, with your rank when cited. An engine's answers usually land within 1 to 3 minutes.
+
+You can open the dashboard while it runs. The scan counts as finished when all answers are in, or when nothing new has arrived for 6 minutes. If an engine returned nothing, the next scheduled scan tries again.
+
+Select **Open my dashboard** when you are ready.
+
+</Step>
+</Steps>
+
+## After your first scan
+
+1. **Read the Overview.** Check **Citation rate**, **Share of voice** and **Avg position**. With only a few answers these numbers are noisy, so treat them as a baseline.
+2. **Open Clusters.** Each topic has a status: **Leading** (citation rate 40% or higher), **Growing** (15% or higher), **Needs work**, **Check target** or **No data**. See [Clusters](/docs/product/clusters).
+3. **Open Prompts.** Start with prompts marked **Never cited**. See [Prompts](/docs/product/prompts).
+4. **Open Sources.** See which websites engines cite instead of you. See [Sources](/docs/product/sources).
+5. **Check Auto-monitor.** A topic is only re-scanned while its **Auto-monitor** switch is on.
+
+<Callout type="info" title="How often prompts re-run">
+The wizard says prompts are re-run every 2 days. Scheduled scans skip workspaces whose trial has ended, and a trial lasts 4 days, so only a few scheduled scans fit inside it.
+</Callout>
+
+## Troubleshooting
+
+<Accordions>
+<Accordion title="Could not extract themes from the website">
+Optic found no usable content. Check that the domain is public and shows content without a login.
+</Accordion>
+<Accordion title="I did not get the verification email">
+Sign up again with the same email. If the last link was sent less than a minute ago, wait, because that link is still valid.
+</Accordion>
+<Accordion title="Some engines show fewer answers than expected">
+An engine may return nothing for a prompt. For example, Google AI Overview does not show an overview for every query. The next scheduled scan tries again.
+</Accordion>
+</Accordions>
+
+## Next steps
+
+<Cards>
+<Card title="Core Concepts" href="/docs/get-started/core-concepts" icon="BookOpen" description="What the numbers mean and how they are worked out." />
+<Card title="Overview" href="/docs/product/overview" icon="LayoutDashboard" description="Tour the dashboard home." />
+</Cards>
